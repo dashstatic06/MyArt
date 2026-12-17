@@ -9,6 +9,7 @@ const images = [
     'DASHSC.jpg',
     'GOGOGOGO.jpg',
     'MANGO.png',
+    'METRO.png',
     'PIXELDASH.png',
     'stay funky.png',
 ];
