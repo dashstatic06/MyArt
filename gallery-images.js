@@ -7,6 +7,7 @@ const images = [
     'CCTWPPR.png',
     'DALLAS.jpg',
     'DASHSC.jpg',
+    'FLOW.png',
     'GOGOGOGO.jpg',
     'MANGO.png',
     'METRO.png',
